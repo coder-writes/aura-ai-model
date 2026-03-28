@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+.venv*/
+venv/
+.env
+*.tflite
+!models/tb_model.tflite
+!models/eye_disease_model.tflite
+.DS_Store
+logs/
